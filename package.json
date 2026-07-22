@@ -1,0 +1,30 @@
+{
+  "name": "champteams-sim",
+  "version": "0.1.0",
+  "description": "Deterministic Pokemon Champions (VGC doubles) battle simulator and rule-based AI, extracted from ChampTeams.gg. Simulate matchups and benchmark teams.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "benchmark": "tsx examples/benchmark.ts",
+    "game": "tsx examples/one-game.ts"
+  },
+  "keywords": [
+    "pokemon",
+    "vgc",
+    "champions",
+    "battle-simulator",
+    "ai",
+    "doubles"
+  ],
+  "dependencies": {
+    "@pkmn/sim": "0.10.11",
+    "@smogon/calc": "^0.11.0",
+    "@pkmn/view": "^0.7.3",
+    "@pkmn/protocol": "^0.7.3"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "tsx": "^4.21.0"
+  }
+}

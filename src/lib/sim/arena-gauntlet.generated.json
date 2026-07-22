@@ -1,0 +1,5801 @@
+{
+  "weekOf": "2026-07-22",
+  "generatedAt": "2026-07-22T12:12:41.337Z",
+  "format": "gen9championsvgc2026regmb",
+  "opponents": [
+    {
+      "id": "aerodactyl-tailwind",
+      "name": "Aerodactyl Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Aerodactyl-Mega",
+          "species": "Aerodactyl-Mega",
+          "item": "Aerodactylite",
+          "ability": "Tough Claws",
+          "moves": [
+            "Rock Slide",
+            "Tailwind",
+            "Dual Wingbeat",
+            "Ice Fang"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Farigiraf",
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "moves": [
+            "Trick Room",
+            "Thunderbolt",
+            "Psychic",
+            "Helping Hand"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sylveon",
+          "species": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "moves": [
+            "Hyper Voice",
+            "Quick Attack",
+            "Hyper Beam",
+            "Detect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "staraptor-sand",
+      "name": "Staraptor Sand",
+      "archetype": "Sandstorm offense",
+      "sets": [
+        {
+          "name": "Excadrill",
+          "species": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "moves": [
+            "Iron Head",
+            "Protect",
+            "Rock Slide",
+            "High Horsepower"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Gholdengo",
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Protect",
+            "Nasty Plot"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Milotic",
+          "species": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "moves": [
+            "Protect",
+            "Scald",
+            "Icy Wind",
+            "Muddy Water"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sinistcha",
+          "species": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "moves": [
+            "Rage Powder",
+            "Matcha Gotcha",
+            "Protect",
+            "Trick Room"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Staraptor-Mega",
+          "species": "Staraptor-Mega",
+          "item": "Staraptite",
+          "ability": "Contrary",
+          "moves": [
+            "Close Combat",
+            "Protect",
+            "Brave Bird",
+            "Roost"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Tyranitar-Mega",
+          "species": "Tyranitar-Mega",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "moves": [
+            "Protect",
+            "Rock Slide",
+            "Knock Off",
+            "Low Kick"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "charizard-sun",
+      "name": "Charizard Sun",
+      "archetype": "Sun offense",
+      "sets": [
+        {
+          "name": "Archaludon",
+          "species": "Archaludon",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "moves": [
+            "Electro Shot",
+            "Protect",
+            "Flash Cannon",
+            "Dragon Pulse"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Basculegion",
+          "species": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "moves": [
+            "Last Respects",
+            "Aqua Jet",
+            "Wave Crash",
+            "Flip Turn"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Grimmsnarl",
+          "species": "Grimmsnarl",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "moves": [
+            "Reflect",
+            "Parting Shot",
+            "Light Screen",
+            "Spirit Break"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Pelipper",
+          "species": "Pelipper",
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Venusaur",
+          "species": "Venusaur",
+          "item": "Focus Sash",
+          "ability": "Chlorophyll",
+          "moves": [
+            "Sludge Bomb",
+            "Protect",
+            "Earth Power",
+            "Sleep Powder"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "blastoise-redirection",
+      "name": "Blastoise Redirection",
+      "archetype": "Redirection offense",
+      "sets": [
+        {
+          "name": "Blastoise-Mega",
+          "species": "Blastoise-Mega",
+          "item": "Blastoisinite",
+          "ability": "Mega Launcher",
+          "moves": [
+            "Water Spout",
+            "Dark Pulse",
+            "Shell Smash",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Delphox-Mega",
+          "species": "Delphox-Mega",
+          "item": "Delphoxite",
+          "ability": "Levitate",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Nasty Plot",
+            "Psyshock"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sinistcha",
+          "species": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "moves": [
+            "Rage Powder",
+            "Matcha Gotcha",
+            "Protect",
+            "Trick Room"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sneasler",
+          "species": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Dire Claw",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "blaziken-snow",
+      "name": "Blaziken Snow",
+      "archetype": "Snow / Aurora Veil offense",
+      "sets": [
+        {
+          "name": "Basculegion",
+          "species": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "moves": [
+            "Last Respects",
+            "Aqua Jet",
+            "Wave Crash",
+            "Flip Turn"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Blaziken-Mega",
+          "species": "Blaziken-Mega",
+          "item": "Blazikenite",
+          "ability": "Speed Boost",
+          "moves": [
+            "Close Combat",
+            "Flare Blitz",
+            "Rock Slide",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Lycanroc-Dusk",
+          "species": "Lycanroc-Dusk",
+          "item": "Focus Sash",
+          "ability": "Tough Claws",
+          "moves": [
+            "Protect",
+            "Close Combat",
+            "Accelerock",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Ninetales-Alola",
+          "species": "Ninetales-Alola",
+          "item": "Never-Melt Ice",
+          "ability": "Snow Warning",
+          "moves": [
+            "Blizzard",
+            "Protect",
+            "Freeze-Dry",
+            "Encore"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Venusaur-Mega",
+          "species": "Venusaur-Mega",
+          "item": "Venusaurite",
+          "ability": "Thick Fat",
+          "moves": [
+            "Sludge Bomb",
+            "Protect",
+            "Earth Power",
+            "Giga Drain"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "gengar-rain",
+      "name": "Gengar Rain",
+      "archetype": "Rain offense",
+      "sets": [
+        {
+          "name": "Archaludon",
+          "species": "Archaludon",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "moves": [
+            "Electro Shot",
+            "Protect",
+            "Flash Cannon",
+            "Dragon Pulse"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Gengar-Mega",
+          "species": "Gengar-Mega",
+          "item": "Gengarite",
+          "ability": "Shadow Tag",
+          "moves": [
+            "Protect",
+            "Shadow Ball",
+            "Perish Song",
+            "Sludge Bomb"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Politoed",
+          "species": "Politoed",
+          "item": "Life Orb",
+          "ability": "Drizzle",
+          "moves": [
+            "Weather Ball",
+            "Protect",
+            "Perish Song",
+            "Encore"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Swampert-Mega",
+          "species": "Swampert-Mega",
+          "item": "Swampertite",
+          "ability": "Swift Swim",
+          "moves": [
+            "Protect",
+            "Wave Crash",
+            "Ice Punch",
+            "Earthquake"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Vivillon",
+          "species": "Vivillon",
+          "item": "Focus Sash",
+          "ability": "Compound Eyes",
+          "moves": [
+            "Sleep Powder",
+            "Hurricane",
+            "Rage Powder",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "blaziken-snow-dragonite",
+      "name": "Blaziken Snow + Dragonite",
+      "archetype": "Snow / Aurora Veil offense",
+      "sets": [
+        {
+          "name": "Blaziken-Mega",
+          "species": "Blaziken-Mega",
+          "item": "Blazikenite",
+          "ability": "Speed Boost",
+          "moves": [
+            "Close Combat",
+            "Flare Blitz",
+            "Rock Slide",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Dragonite",
+          "species": "Dragonite",
+          "item": "Life Orb",
+          "ability": "Inner Focus",
+          "moves": [
+            "Extreme Speed",
+            "Protect",
+            "Dragon Claw",
+            "Low Kick"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Froslass-Mega",
+          "species": "Froslass-Mega",
+          "item": "Froslassite",
+          "ability": "Snow Warning",
+          "moves": [
+            "Protect",
+            "Blizzard",
+            "Shadow Ball",
+            "Aurora Veil"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sneasler",
+          "species": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Dire Claw",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Toxapex",
+          "species": "Toxapex",
+          "item": "Leftovers",
+          "ability": "Regenerator",
+          "moves": [
+            "Infestation",
+            "Toxic",
+            "Wide Guard",
+            "Baneful Bunker"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "charizard-sun-annihilape",
+      "name": "Charizard Sun + Annihilape",
+      "archetype": "Sun offense",
+      "sets": [
+        {
+          "name": "Annihilape",
+          "species": "Annihilape",
+          "item": "Focus Sash",
+          "ability": "Defiant",
+          "moves": [
+            "Protect",
+            "Close Combat",
+            "Phantom Force",
+            "Rock Tomb"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Toxapex",
+          "species": "Toxapex",
+          "item": "Leftovers",
+          "ability": "Regenerator",
+          "moves": [
+            "Infestation",
+            "Toxic",
+            "Wide Guard",
+            "Baneful Bunker"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Venusaur",
+          "species": "Venusaur",
+          "item": "Wide Lens",
+          "ability": "Chlorophyll",
+          "moves": [
+            "Sludge Bomb",
+            "Protect",
+            "Earth Power",
+            "Sleep Powder"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "mawile-redirection",
+      "name": "Mawile Redirection",
+      "archetype": "Redirection offense",
+      "sets": [
+        {
+          "name": "Ceruledge",
+          "species": "Ceruledge",
+          "item": "Colbur Berry",
+          "ability": "Flash Fire",
+          "moves": [
+            "Bitter Blade",
+            "Protect",
+            "Shadow Sneak",
+            "Bulk Up"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Mawile-Mega",
+          "species": "Mawile-Mega",
+          "item": "Mawilite",
+          "ability": "Huge Power",
+          "moves": [
+            "Play Rough",
+            "Sucker Punch",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Milotic",
+          "species": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "moves": [
+            "Protect",
+            "Scald",
+            "Icy Wind",
+            "Muddy Water"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Raichu-Mega-Y",
+          "species": "Raichu-Mega-Y",
+          "item": "Raichunite Y",
+          "ability": "No Guard",
+          "moves": [
+            "Zap Cannon",
+            "Focus Blast",
+            "Protect",
+            "Fake Out"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sinistcha",
+          "species": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "moves": [
+            "Rage Powder",
+            "Matcha Gotcha",
+            "Protect",
+            "Trick Room"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "staraptor-tailwind",
+      "name": "Staraptor Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Ceruledge",
+          "species": "Ceruledge",
+          "item": "Colbur Berry",
+          "ability": "Flash Fire",
+          "moves": [
+            "Bitter Blade",
+            "Protect",
+            "Shadow Sneak",
+            "Bulk Up"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Gholdengo",
+          "species": "Gholdengo",
+          "item": "Leftovers",
+          "ability": "Good as Gold",
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Protect",
+            "Nasty Plot"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Staraptor-Mega",
+          "species": "Staraptor-Mega",
+          "item": "Staraptite",
+          "ability": "Contrary",
+          "moves": [
+            "Close Combat",
+            "Protect",
+            "Brave Bird",
+            "Roost"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Whimsicott",
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "moves": [
+            "Tailwind",
+            "Moonblast",
+            "Encore",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    }
+  ],
+  "winners": [
+    {
+      "id": "raichu-redirection",
+      "name": "Raichu Redirection",
+      "archetype": "Redirection offense",
+      "sets": [
+        {
+          "name": "Raichu-Mega-Y",
+          "species": "Raichu-Mega-Y",
+          "item": "Raichunite Y",
+          "ability": "No Guard",
+          "moves": [
+            "Zap Cannon",
+            "Focus Blast",
+            "Protect",
+            "Fake Out"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Farigiraf",
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "moves": [
+            "Trick Room",
+            "Thunderbolt",
+            "Psychic",
+            "Helping Hand"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Mawile-Mega",
+          "species": "Mawile-Mega",
+          "item": "Mawilite",
+          "ability": "Huge Power",
+          "moves": [
+            "Play Rough",
+            "Sucker Punch",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Vivillon",
+          "species": "Vivillon",
+          "item": "Focus Sash",
+          "ability": "Compound Eyes",
+          "moves": [
+            "Sleep Powder",
+            "Hurricane",
+            "Rage Powder",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Torkoal",
+          "species": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "moves": [
+            "Protect",
+            "Eruption",
+            "Weather Ball",
+            "Heat Wave"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "tyranitar-sand",
+      "name": "Tyranitar Sand",
+      "archetype": "Sandstorm offense",
+      "sets": [
+        {
+          "name": "Tyranitar-Mega",
+          "species": "Tyranitar-Mega",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "moves": [
+            "Protect",
+            "Rock Slide",
+            "Knock Off",
+            "Low Kick"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Excadrill",
+          "species": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "moves": [
+            "Iron Head",
+            "Protect",
+            "Rock Slide",
+            "High Horsepower"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Milotic",
+          "species": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "moves": [
+            "Protect",
+            "Scald",
+            "Icy Wind",
+            "Muddy Water"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sinistcha",
+          "species": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "moves": [
+            "Rage Powder",
+            "Matcha Gotcha",
+            "Protect",
+            "Trick Room"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Staraptor-Mega",
+          "species": "Staraptor-Mega",
+          "item": "Staraptite",
+          "ability": "Contrary",
+          "moves": [
+            "Close Combat",
+            "Protect",
+            "Brave Bird",
+            "Roost"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Gholdengo",
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Protect",
+            "Nasty Plot"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "blaziken-snow",
+      "name": "Blaziken Snow",
+      "archetype": "Snow / Aurora Veil offense",
+      "sets": [
+        {
+          "name": "Blaziken-Mega",
+          "species": "Blaziken-Mega",
+          "item": "Blazikenite",
+          "ability": "Speed Boost",
+          "moves": [
+            "Close Combat",
+            "Flare Blitz",
+            "Rock Slide",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Venusaur-Mega",
+          "species": "Venusaur-Mega",
+          "item": "Venusaurite",
+          "ability": "Thick Fat",
+          "moves": [
+            "Sludge Bomb",
+            "Protect",
+            "Earth Power",
+            "Giga Drain"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Ninetales-Alola",
+          "species": "Ninetales-Alola",
+          "item": "Never-Melt Ice",
+          "ability": "Snow Warning",
+          "moves": [
+            "Blizzard",
+            "Protect",
+            "Freeze-Dry",
+            "Encore"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Lycanroc-Dusk",
+          "species": "Lycanroc-Dusk",
+          "item": "Focus Sash",
+          "ability": "Tough Claws",
+          "moves": [
+            "Protect",
+            "Close Combat",
+            "Accelerock",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Basculegion",
+          "species": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "moves": [
+            "Last Respects",
+            "Aqua Jet",
+            "Wave Crash",
+            "Flip Turn"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "staraptor-tailwind",
+      "name": "Staraptor Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Whimsicott",
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "moves": [
+            "Tailwind",
+            "Moonblast",
+            "Encore",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Ceruledge",
+          "species": "Ceruledge",
+          "item": "Colbur Berry",
+          "ability": "Flash Fire",
+          "moves": [
+            "Bitter Blade",
+            "Protect",
+            "Shadow Sneak",
+            "Bulk Up"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Gholdengo",
+          "species": "Gholdengo",
+          "item": "Leftovers",
+          "ability": "Good as Gold",
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Protect",
+            "Nasty Plot"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Staraptor-Mega",
+          "species": "Staraptor-Mega",
+          "item": "Staraptite",
+          "ability": "Contrary",
+          "moves": [
+            "Close Combat",
+            "Protect",
+            "Brave Bird",
+            "Roost"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "charizard-tailwind",
+      "name": "Charizard Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Aerodactyl-Mega",
+          "species": "Aerodactyl-Mega",
+          "item": "Aerodactylite",
+          "ability": "Tough Claws",
+          "moves": [
+            "Rock Slide",
+            "Tailwind",
+            "Dual Wingbeat",
+            "Ice Fang"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Gholdengo",
+          "species": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Protect",
+            "Nasty Plot"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Leftovers",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Whimsicott",
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "moves": [
+            "Tailwind",
+            "Moonblast",
+            "Encore",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "charizard-sun",
+      "name": "Charizard Sun",
+      "archetype": "Sun offense",
+      "sets": [
+        {
+          "name": "Venusaur",
+          "species": "Venusaur",
+          "item": "Focus Sash",
+          "ability": "Chlorophyll",
+          "moves": [
+            "Sludge Bomb",
+            "Protect",
+            "Earth Power",
+            "Sleep Powder"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Basculegion",
+          "species": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "moves": [
+            "Last Respects",
+            "Aqua Jet",
+            "Wave Crash",
+            "Flip Turn"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Archaludon",
+          "species": "Archaludon",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "moves": [
+            "Electro Shot",
+            "Protect",
+            "Flash Cannon",
+            "Dragon Pulse"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Pelipper",
+          "species": "Pelipper",
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Grimmsnarl",
+          "species": "Grimmsnarl",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "moves": [
+            "Reflect",
+            "Parting Shot",
+            "Light Screen",
+            "Spirit Break"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "aerodactyl-tailwind",
+      "name": "Aerodactyl Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Aerodactyl-Mega",
+          "species": "Aerodactyl-Mega",
+          "item": "Aerodactylite",
+          "ability": "Tough Claws",
+          "moves": [
+            "Rock Slide",
+            "Tailwind",
+            "Dual Wingbeat",
+            "Ice Fang"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sylveon",
+          "species": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "moves": [
+            "Hyper Voice",
+            "Quick Attack",
+            "Hyper Beam",
+            "Detect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Farigiraf",
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "moves": [
+            "Trick Room",
+            "Thunderbolt",
+            "Psychic",
+            "Helping Hand"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "blaziken-tailwind",
+      "name": "Blaziken Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Blaziken-Mega",
+          "species": "Blaziken-Mega",
+          "item": "Blazikenite",
+          "ability": "Speed Boost",
+          "moves": [
+            "Close Combat",
+            "Flare Blitz",
+            "Rock Slide",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Tsareena",
+          "species": "Tsareena",
+          "item": "Wide Lens",
+          "ability": "Queenly Majesty",
+          "moves": [
+            "Triple Axel",
+            "Protect",
+            "Power Whip",
+            "Low Kick"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Rotom-Wash",
+          "species": "Rotom-Wash",
+          "item": "Sitrus Berry",
+          "ability": "Levitate",
+          "moves": [
+            "Hydro Pump",
+            "Thunderbolt",
+            "Will-O-Wisp",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Aerodactyl-Mega",
+          "species": "Aerodactyl-Mega",
+          "item": "Aerodactylite",
+          "ability": "Tough Claws",
+          "moves": [
+            "Rock Slide",
+            "Tailwind",
+            "Dual Wingbeat",
+            "Ice Fang"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "charizard-sun-grimmsnarl",
+      "name": "Charizard Sun + Grimmsnarl",
+      "archetype": "Sun offense",
+      "sets": [
+        {
+          "name": "Grimmsnarl",
+          "species": "Grimmsnarl",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "moves": [
+            "Reflect",
+            "Parting Shot",
+            "Light Screen",
+            "Spirit Break"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Basculegion",
+          "species": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "moves": [
+            "Last Respects",
+            "Aqua Jet",
+            "Wave Crash",
+            "Flip Turn"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Venusaur",
+          "species": "Venusaur",
+          "item": "Focus Sash",
+          "ability": "Chlorophyll",
+          "moves": [
+            "Sludge Bomb",
+            "Protect",
+            "Earth Power",
+            "Sleep Powder"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "froslass-snow",
+      "name": "Froslass Snow",
+      "archetype": "Snow / Aurora Veil offense",
+      "sets": [
+        {
+          "name": "Froslass-Mega",
+          "species": "Froslass-Mega",
+          "item": "Froslassite",
+          "ability": "Snow Warning",
+          "moves": [
+            "Protect",
+            "Blizzard",
+            "Shadow Ball",
+            "Aurora Veil"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Dragonite",
+          "species": "Dragonite",
+          "item": "Life Orb",
+          "ability": "Inner Focus",
+          "moves": [
+            "Extreme Speed",
+            "Protect",
+            "Dragon Claw",
+            "Low Kick"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Toxapex",
+          "species": "Toxapex",
+          "item": "Leftovers",
+          "ability": "Regenerator",
+          "moves": [
+            "Infestation",
+            "Toxic",
+            "Wide Guard",
+            "Baneful Bunker"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sneasler",
+          "species": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Dire Claw",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Blaziken-Mega",
+          "species": "Blaziken-Mega",
+          "item": "Blazikenite",
+          "ability": "Speed Boost",
+          "moves": [
+            "Close Combat",
+            "Flare Blitz",
+            "Rock Slide",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    }
+  ],
+  "diverse": [
+    {
+      "id": "charizard-tailwind",
+      "name": "Charizard Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Charizard-Mega-Y",
+          "species": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Drought",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Weather Ball",
+            "Solar Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Aerodactyl-Mega",
+          "species": "Aerodactyl-Mega",
+          "item": "Aerodactylite",
+          "ability": "Tough Claws",
+          "moves": [
+            "Rock Slide",
+            "Tailwind",
+            "Dual Wingbeat",
+            "Ice Fang"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Farigiraf",
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "moves": [
+            "Trick Room",
+            "Thunderbolt",
+            "Psychic",
+            "Helping Hand"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Garchomp",
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "moves": [
+            "Dragon Claw",
+            "Protect",
+            "Earthquake",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sylveon",
+          "species": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "moves": [
+            "Hyper Voice",
+            "Quick Attack",
+            "Hyper Beam",
+            "Detect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "swampert-rain",
+      "name": "Swampert Rain",
+      "archetype": "Rain offense",
+      "sets": [
+        {
+          "name": "Basculegion",
+          "species": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "moves": [
+            "Last Respects",
+            "Aqua Jet",
+            "Wave Crash",
+            "Flip Turn"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Swampert-Mega",
+          "species": "Swampert-Mega",
+          "item": "Swampertite",
+          "ability": "Swift Swim",
+          "moves": [
+            "Protect",
+            "Wave Crash",
+            "Ice Punch",
+            "Earthquake"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Pelipper",
+          "species": "Pelipper",
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "moves": [
+            "Hurricane",
+            "Tailwind",
+            "Weather Ball",
+            "Wide Guard"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sinistcha",
+          "species": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "moves": [
+            "Rage Powder",
+            "Matcha Gotcha",
+            "Protect",
+            "Trick Room"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Grimmsnarl",
+          "species": "Grimmsnarl",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "moves": [
+            "Reflect",
+            "Parting Shot",
+            "Light Screen",
+            "Spirit Break"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Archaludon",
+          "species": "Archaludon",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "moves": [
+            "Electro Shot",
+            "Protect",
+            "Flash Cannon",
+            "Dragon Pulse"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "metagross-tailwind",
+      "name": "Metagross Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Metagross-Mega",
+          "species": "Metagross-Mega",
+          "item": "Metagrossite",
+          "ability": "Tough Claws",
+          "moves": [
+            "Protect",
+            "Psychic Fangs",
+            "Iron Head",
+            "Bullet Punch"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Lycanroc-Dusk",
+          "species": "Lycanroc-Dusk",
+          "item": "Focus Sash",
+          "ability": "Tough Claws",
+          "moves": [
+            "Protect",
+            "Close Combat",
+            "Accelerock",
+            "Rock Slide"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Hydreigon",
+          "species": "Hydreigon",
+          "item": "Choice Scarf",
+          "ability": "Levitate",
+          "moves": [
+            "Dark Pulse",
+            "Draco Meteor",
+            "Snarl",
+            "Earth Power"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Talonflame",
+          "species": "Talonflame",
+          "item": "Sharp Beak",
+          "ability": "Gale Wings",
+          "moves": [
+            "Tailwind",
+            "Protect",
+            "Flare Blitz",
+            "Dual Wingbeat"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Tsareena",
+          "species": "Tsareena",
+          "item": "Wide Lens",
+          "ability": "Queenly Majesty",
+          "moves": [
+            "Triple Axel",
+            "Protect",
+            "Power Whip",
+            "Low Kick"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Staraptor",
+          "species": "Staraptor",
+          "item": "Leftovers",
+          "ability": "Intimidate",
+          "moves": [
+            "Close Combat",
+            "Brave Bird",
+            "Final Gambit",
+            "U-turn"
+          ],
+          "nature": "Jolly",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "altaria-tailwind",
+      "name": "Altaria Tailwind",
+      "archetype": "Tailwind offense",
+      "sets": [
+        {
+          "name": "Altaria-Mega",
+          "species": "Altaria-Mega",
+          "item": "Altarianite",
+          "ability": "Pixilate",
+          "moves": [
+            "Protect",
+            "Hyper Voice",
+            "Tailwind",
+            "Perish Song"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Skeledirge",
+          "species": "Skeledirge",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "moves": [
+            "Torch Song",
+            "Shadow Ball",
+            "Protect",
+            "Will-O-Wisp"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Empoleon",
+          "species": "Empoleon",
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "moves": [
+            "Flash Cannon",
+            "Hydro Pump",
+            "Protect",
+            "Ice Beam"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Wyrdeer",
+          "species": "Wyrdeer",
+          "item": "Colbur Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Trick Room",
+            "Psyshield Bash",
+            "Protect",
+            "Skill Swap"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Toxicroak",
+          "species": "Toxicroak",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "moves": [
+            "Fake Out",
+            "Close Combat",
+            "Poison Jab",
+            "Knock Off"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Serperior",
+          "species": "Serperior",
+          "item": "Life Orb",
+          "ability": "Contrary",
+          "moves": [
+            "Leaf Storm",
+            "Protect",
+            "Dragon Pulse",
+            "Glare"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "golurk-trick-room",
+      "name": "Golurk Trick Room",
+      "archetype": "Trick Room",
+      "sets": [
+        {
+          "name": "Golurk-Mega",
+          "species": "Golurk-Mega",
+          "item": "Golurkite",
+          "ability": "Unseen Fist",
+          "moves": [
+            "Poltergeist",
+            "Headlong Rush",
+            "Protect",
+            "Ice Punch"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Spiritomb",
+          "species": "Spiritomb",
+          "item": "Sitrus Berry",
+          "ability": "Pressure",
+          "moves": [
+            "Trick Room",
+            "Snarl",
+            "Will-O-Wisp",
+            "Phantom Force"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Slowking",
+          "species": "Slowking",
+          "item": "Colbur Berry",
+          "ability": "Oblivious",
+          "moves": [
+            "Scald",
+            "Trick Room",
+            "Protect",
+            "Chilly Reception"
+          ],
+          "nature": "Quiet",
+          "evs": {
+            "hp": 252,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 16
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Crabominable-Mega",
+          "species": "Crabominable-Mega",
+          "item": "Crabominite",
+          "ability": "Iron Fist",
+          "moves": [
+            "Protect",
+            "Drain Punch",
+            "Ice Hammer",
+            "Thunder Punch"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Hydrapple",
+          "species": "Hydrapple",
+          "item": "Life Orb",
+          "ability": "Regenerator",
+          "moves": [
+            "Protect",
+            "Fickle Beam",
+            "Earth Power",
+            "Giga Drain"
+          ],
+          "nature": "Quiet",
+          "evs": {
+            "hp": 252,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 16
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Mudsdale",
+          "species": "Mudsdale",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "moves": [
+            "Protect",
+            "Heavy Slam",
+            "High Horsepower",
+            "Earthquake"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "medicham-redirection",
+      "name": "Medicham Redirection",
+      "archetype": "Redirection offense",
+      "sets": [
+        {
+          "name": "Ariados",
+          "species": "Ariados",
+          "item": "Sitrus Berry",
+          "ability": "Insomnia",
+          "moves": [
+            "Rage Powder",
+            "Protect",
+            "String Shot",
+            "Poison Jab"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Houndoom",
+          "species": "Houndoom",
+          "item": "Focus Sash",
+          "ability": "Flash Fire",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Snarl",
+            "Sucker Punch"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Feraligatr",
+          "species": "Feraligatr",
+          "item": "Life Orb",
+          "ability": "Sheer Force",
+          "moves": [
+            "Liquidation",
+            "Ice Punch",
+            "Aqua Jet",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Florges",
+          "species": "Florges",
+          "item": "Leftovers",
+          "ability": "Flower Veil",
+          "moves": [
+            "Moonblast",
+            "Protect",
+            "Pollen Puff",
+            "Psychic"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Medicham-Mega",
+          "species": "Medicham-Mega",
+          "item": "Medichamite",
+          "ability": "Pure Power",
+          "moves": [
+            "Fake Out",
+            "Protect",
+            "Close Combat",
+            "Psycho Cut"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Rhyperior",
+          "species": "Rhyperior",
+          "item": "Shell Bell",
+          "ability": "Solid Rock",
+          "moves": [
+            "Rock Slide",
+            "Protect",
+            "Earthquake",
+            "Heavy Slam"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "scovillain-redirection",
+      "name": "Scovillain Redirection",
+      "archetype": "Redirection offense",
+      "sets": [
+        {
+          "name": "Gliscor",
+          "species": "Gliscor",
+          "item": "Sitrus Berry",
+          "ability": "Hyper Cutter",
+          "moves": [
+            "Protect",
+            "High Horsepower",
+            "Tailwind",
+            "Dual Wingbeat"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Leftovers",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Scovillain-Mega",
+          "species": "Scovillain-Mega",
+          "item": "Scovillainite",
+          "ability": "Spicy Spray",
+          "moves": [
+            "Rage Powder",
+            "Protect",
+            "Overheat",
+            "Giga Drain"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Glimmora-Mega",
+          "species": "Glimmora-Mega",
+          "item": "Glimmoranite",
+          "ability": "Adaptability",
+          "moves": [
+            "Spiky Shield",
+            "Sludge Bomb",
+            "Power Gem",
+            "Earth Power"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Whimsicott",
+          "species": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "moves": [
+            "Tailwind",
+            "Moonblast",
+            "Encore",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Gengar-Mega",
+          "species": "Gengar-Mega",
+          "item": "Gengarite",
+          "ability": "Shadow Tag",
+          "moves": [
+            "Protect",
+            "Shadow Ball",
+            "Perish Song",
+            "Sludge Bomb"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "blastoise-redirection",
+      "name": "Blastoise Redirection",
+      "archetype": "Redirection offense",
+      "sets": [
+        {
+          "name": "Sneasler",
+          "species": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Dire Claw",
+            "Protect"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Blastoise-Mega",
+          "species": "Blastoise-Mega",
+          "item": "Blastoisinite",
+          "ability": "Mega Launcher",
+          "moves": [
+            "Water Spout",
+            "Dark Pulse",
+            "Shell Smash",
+            "Protect"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Kingambit",
+          "species": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "moves": [
+            "Sucker Punch",
+            "Kowtow Cleave",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Delphox-Mega",
+          "species": "Delphox-Mega",
+          "item": "Delphoxite",
+          "ability": "Levitate",
+          "moves": [
+            "Heat Wave",
+            "Protect",
+            "Nasty Plot",
+            "Psyshock"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sinistcha",
+          "species": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "moves": [
+            "Rage Powder",
+            "Matcha Gotcha",
+            "Protect",
+            "Trick Room"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "drampa-trick-room",
+      "name": "Drampa Trick Room",
+      "archetype": "Trick Room",
+      "sets": [
+        {
+          "name": "Farigiraf",
+          "species": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "moves": [
+            "Trick Room",
+            "Thunderbolt",
+            "Psychic",
+            "Helping Hand"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Incineroar",
+          "species": "Incineroar",
+          "item": "Leftovers",
+          "ability": "Intimidate",
+          "moves": [
+            "Fake Out",
+            "Parting Shot",
+            "Flare Blitz",
+            "Throat Chop"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Hatterene",
+          "species": "Hatterene",
+          "item": "Life Orb",
+          "ability": "Magic Bounce",
+          "moves": [
+            "Dazzling Gleam",
+            "Trick Room",
+            "Psychic",
+            "Protect"
+          ],
+          "nature": "Quiet",
+          "evs": {
+            "hp": 252,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 16
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Drampa-Mega",
+          "species": "Drampa-Mega",
+          "item": "Drampanite",
+          "ability": "Berserk",
+          "moves": [
+            "Hyper Voice",
+            "Protect",
+            "Earth Power",
+            "Dragon Pulse"
+          ],
+          "nature": "Quiet",
+          "evs": {
+            "hp": 252,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 16
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Torkoal",
+          "species": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "moves": [
+            "Protect",
+            "Eruption",
+            "Weather Ball",
+            "Heat Wave"
+          ],
+          "nature": "Brave",
+          "evs": {
+            "hp": 252,
+            "atk": 252,
+            "def": 16,
+            "spa": 0,
+            "spd": 0,
+            "spe": 0
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 0
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Mawile-Mega",
+          "species": "Mawile-Mega",
+          "item": "Mawilite",
+          "ability": "Huge Power",
+          "moves": [
+            "Play Rough",
+            "Sucker Punch",
+            "Protect",
+            "Iron Head"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    },
+    {
+      "id": "staraptor-screens",
+      "name": "Staraptor Screens",
+      "archetype": "Screens hyper-offense",
+      "sets": [
+        {
+          "name": "Staraptor-Mega",
+          "species": "Staraptor-Mega",
+          "item": "Staraptite",
+          "ability": "Contrary",
+          "moves": [
+            "Close Combat",
+            "Protect",
+            "Brave Bird",
+            "Roost"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Sableye",
+          "species": "Sableye",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "moves": [
+            "Light Screen",
+            "Rain Dance",
+            "Reflect",
+            "Will-O-Wisp"
+          ],
+          "nature": "Adamant",
+          "evs": {
+            "hp": 16,
+            "atk": 252,
+            "def": 0,
+            "spa": 0,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Archaludon",
+          "species": "Archaludon",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "moves": [
+            "Electro Shot",
+            "Protect",
+            "Flash Cannon",
+            "Dragon Pulse"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Glimmora",
+          "species": "Glimmora",
+          "item": "Focus Sash",
+          "ability": "Toxic Debris",
+          "moves": [
+            "Sludge Bomb",
+            "Power Gem",
+            "Earth Power",
+            "Spiky Shield"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Milotic",
+          "species": "Milotic",
+          "item": "Sitrus Berry",
+          "ability": "Competitive",
+          "moves": [
+            "Protect",
+            "Scald",
+            "Icy Wind",
+            "Muddy Water"
+          ],
+          "nature": "Modest",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        },
+        {
+          "name": "Rotom-Heat",
+          "species": "Rotom-Heat",
+          "item": "Choice Scarf",
+          "ability": "Levitate",
+          "moves": [
+            "Overheat",
+            "Thunderbolt",
+            "Volt Switch",
+            "Discharge"
+          ],
+          "nature": "Timid",
+          "evs": {
+            "hp": 16,
+            "atk": 0,
+            "def": 0,
+            "spa": 252,
+            "spd": 0,
+            "spe": 252
+          },
+          "ivs": {
+            "hp": 31,
+            "atk": 31,
+            "def": 31,
+            "spa": 31,
+            "spd": 31,
+            "spe": 31
+          },
+          "level": 50,
+          "gender": ""
+        }
+      ]
+    }
+  ]
+}
