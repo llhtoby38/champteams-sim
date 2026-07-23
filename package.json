@@ -7,7 +7,8 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "benchmark": "tsx examples/benchmark.ts",
-    "game": "tsx examples/one-game.ts"
+    "game": "tsx examples/one-game.ts",
+    "test-team": "tsx examples/test-team.ts"
   },
   "keywords": [
     "pokemon",

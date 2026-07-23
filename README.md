@@ -14,6 +14,18 @@ npm run benchmark   # benchmark the sample team vs this week's 10 meta teams
 
 Edit `examples/_sample-team.ts` to drop in your own team (a team is just an array of Showdown-style `PokemonSet` objects), then re-run.
 
+## Test your own team (end to end)
+
+Paste a team in Showdown format, benchmark it against this week's gauntlet, and watch the battles — the whole flow the AI Arena runs, in one command.
+
+```bash
+npm run test-team                      # uses examples/my-team.txt
+npm run test-team -- path/to/team.txt  # your own Showdown paste
+npm run test-team -- team.txt --replay # play-by-play for every matchup, not just the worst
+```
+
+It imports the paste, plays 5 deterministic games against each of the 10 Top Meta teams, prints a win/loss record and an overall Benchmark Score, then narrates the worst matchup turn by turn so you can see exactly what the bot did. Bringing 4 is legal in Champions, so 4-mon teams work too.
+
 ## What's in the box
 
 - **A deterministic battle engine** (`src/lib/sim/engine.ts`) built on [`@pkmn/sim`](https://github.com/pkmn/ps). Same seed plus same teams gives the exact same game, every time.
